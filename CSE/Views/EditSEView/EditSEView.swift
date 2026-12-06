@@ -103,7 +103,7 @@ struct EditSEView: View {
                 Toggle(isOn: $useDefaultCSE) {
                     UITemplates.IconLabel(icon: "magnifyingglass", text: "Default Search Engine")
                 }
-                .tint(.accent)
+                .tint(.dropblue)
                 .onChange(of: useDefaultCSE) { newValue in
                     viewModel.handleToggleChange(isOn: newValue, key: "com.tsg0o0.cse.CCWidget.UseDefaultCSE")
                 }
@@ -113,7 +113,7 @@ struct EditSEView: View {
                 Toggle(isOn: $usePrivateCSE) {
                     UITemplates.IconLabel(icon: "hand.raised", text: "Private Search Engine")
                 }
-                .tint(.accent)
+                .tint(.dropblue)
                 .onChange(of: usePrivateCSE) { newValue in
                     viewModel.handleToggleChange(isOn: newValue, key: "com.tsg0o0.cse.CCWidget.UsePrivateCSE")
                 }

@@ -39,7 +39,7 @@ extension TutorialViews {
 
                     if #available(iOS 17.0, macOS 14.0, *) {
                         Toggle("Also Use in Private Browsing", isOn: $alsousepriv.animation())
-                            .tint(.accent)
+                            .tint(.dropblue)
                             .onChange(of: alsousepriv) { _ in
                                 withAnimation { alsouseprivToggle = alsousepriv }
                             }

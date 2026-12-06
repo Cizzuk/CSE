@@ -82,7 +82,7 @@ class BackupView {
 
                     Section {
                         Toggle("Auto Backup to iCloud", isOn: $iCloudAutoBackup)
-                            .tint(.accent)
+                            .tint(.dropblue)
                         Button(action: {
                             #if !os(visionOS)
                                 UIImpactFeedbackGenerator(style: .light).impactOccurred()
