@@ -32,7 +32,20 @@ struct AboutView: View {
                     destination: URL(string: "https://github.com/Cizzuk/CSE")!,
                     label: {
                         UITemplates.IconLabel(icon: "ladybug", text: "Source")
-                    })
+                    }
+                )
+                .contextMenu {
+                    Link(
+                        destination: URL(string: "https://github.com/Cizzuk/CSE")!,
+                        label: {
+                            Text("GitHub")
+                        })
+                    Link(
+                        destination: URL(string: "https://forgejo.cizzuk.net/Cizzuk/CSE")!,
+                        label: {
+                            Text("Forgejo")
+                        })
+                }
                 Link(
                     destination: URL(string: "https://i.cizzuk.net/privacy/")!,
                     label: {
