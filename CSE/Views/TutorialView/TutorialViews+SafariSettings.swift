@@ -55,21 +55,23 @@ extension TutorialViews {
                         }
                     }
                 } footer: {
-                    VStack(alignment: .leading) {
+                    VStack(alignment: .leading, spacing: 20) {
                         #if targetEnvironment(macCatalyst)
                             Text("Open Safari, go to Safari → Settings... and select 'Search' tab to find these settings.")
                         #else
                             Text("You can find these settings in Settings → Apps → Safari.")
                         #endif
 
+                        if SafariSEs(rawValue: searchengine)?.isImageSearchAvailable ?? false || SafariSEs(rawValue: privsearchengine)?.isImageSearchAvailable ?? false {
+                            Text("If you use image search in Safari, CSE will not change the search engine.")
+                        }
+
                         if !SafariSEs.availableEngines.contains(.google) {
-                            Spacer()
                             Text("If you set Google as your search engine, please set another search engine.")
                         }
 
                         // Yandex warning
                         if currentRegion == "UA" || currentRegion == "TR" {
-                            Spacer()
                             Text("Yandex is currently unavailable.")
                         }
                     }
