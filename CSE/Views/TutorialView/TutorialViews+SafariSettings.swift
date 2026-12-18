@@ -62,8 +62,10 @@ extension TutorialViews {
                             Text("You can find these settings in Settings → Apps → Safari.")
                         #endif
 
-                        if SafariSEs(rawValue: searchengine)?.isImageSearchAvailable ?? false || SafariSEs(rawValue: privsearchengine)?.isImageSearchAvailable ?? false {
-                            Text("If you use image search in Safari, CSE will not change the search engine.")
+                        if #available(iOS 27.4, macOS 27.4, visionOS 27.4, *) {
+                            if SafariSEs(rawValue: searchengine)?.isImageSearchAvailable ?? false || SafariSEs(rawValue: privsearchengine)?.isImageSearchAvailable ?? false {
+                                Text("If you use image search in Safari, CSE will not change the search engine.")
+                            }
                         }
 
                         if !SafariSEs.availableEngines.contains(.google) {
