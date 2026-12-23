@@ -63,7 +63,7 @@ extension TutorialViews {
                         #endif
 
                         if #available(iOS 27.4, macOS 27.4, visionOS 27.4, *) {
-                            if SafariSEs(rawValue: searchengine)?.isImageSearchAvailable ?? false || SafariSEs(rawValue: privsearchengine)?.isImageSearchAvailable ?? false {
+                            if SafariSEs(rawValue: searchengine)?.isImageSearchAvailable ?? false || (!alsousepriv && SafariSEs(rawValue: privsearchengine)?.isImageSearchAvailable ?? false) {
                                 Text("If you use image search in Safari, CSE will not change the search engine.")
                             }
                         }
