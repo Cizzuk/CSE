@@ -173,29 +173,48 @@ class BackupView {
                 // if visionOS, use file
                 let documentPicker = UIDocumentPickerViewController(forExporting: [fileURL], asCopy: true)
                 documentPicker.modalPresentationStyle = .formSheet
-                if let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
-                    let rootViewController = windowScene.windows.first?.rootViewController
-                {
-                    rootViewController.present(documentPicker, animated: true, completion: nil)
-                }
+                presentExportController(documentPicker)
             #elseif targetEnvironment(macCatalyst)
                 // if macOS, use finder
                 let documentPicker = UIDocumentPickerViewController(forExporting: [fileURL], asCopy: true)
                 documentPicker.modalPresentationStyle = .formSheet
-                if let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
-                    let rootViewController = windowScene.windows.first?.rootViewController
-                {
-                    rootViewController.present(documentPicker, animated: true, completion: nil)
-                }
+                presentExportController(documentPicker)
             #else
                 // if ios, use share sheet
                 let activityViewController = UIActivityViewController(activityItems: [fileURL], applicationActivities: nil)
-                if let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
-                    let rootViewController = windowScene.windows.first?.rootViewController
-                {
-                    rootViewController.present(activityViewController, animated: true, completion: nil)
-                }
+                presentExportController(activityViewController)
             #endif
+        }
+
+        private func presentExportController(_ viewController: UIViewController) {
+            guard let presenter = Self.topViewController() else { return }
+            if presenter is UIActivityViewController { return }
+
+            // popover for iPad
+            if let popover = viewController.popoverPresentationController {
+                popover.sourceView = presenter.view
+                popover.sourceRect = CGRect(
+                    x: presenter.view.bounds.midX,
+                    y: presenter.view.bounds.midY,
+                    width: 1,
+                    height: 1
+                )
+                popover.permittedArrowDirections = []
+            }
+
+            presenter.present(viewController, animated: true, completion: nil)
+        }
+
+        private static func topViewController() -> UIViewController? {
+            let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+            let windowScene =
+                scenes.first { $0.activationState == .foregroundActive } ?? scenes.first
+            let window = windowScene?.windows.first { $0.isKeyWindow } ?? windowScene?.windows.first
+            var presenter = window?.rootViewController
+            while let presented = presenter?.presentedViewController {
+                presenter = presented
+            }
+            return presenter
         }
     }
 
