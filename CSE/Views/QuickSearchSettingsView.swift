@@ -15,7 +15,7 @@ struct QuickSearchSettingsView: View {
         List {
             Section {
                 Toggle("Allow Keyword Only Search", isOn: $keywordOnly)
-                    .tint(.accent)
+                    .tint(.dropblue)
             } footer: {
                 Text("CSE will use Quick Search Engines even if you only enter the keyword in the search query.")
             }

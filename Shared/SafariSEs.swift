@@ -81,6 +81,13 @@ enum SafariSEs: String, CaseIterable {
         }
     }
 
+    var isImageSearchAvailable: Bool {
+        if self == .google {
+            return true
+        }
+        return false
+    }
+
     // MARK: - URL Matching
 
     var domains: [String] {

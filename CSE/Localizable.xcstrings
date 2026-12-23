@@ -4903,6 +4903,9 @@
         }
       }
     },
+    "Forgejo" : {
+      "shouldTranslate" : false
+    },
     "Get ${settings} for ${type}" : {
       "localizations" : {
         "ar" : {
@@ -6884,9 +6887,6 @@
           }
         }
       }
-    },
-    "MIT License\n\nCopyright (c) 2025 Cizzuk\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: \n \nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. \n \nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE." : {
-      "shouldTranslate" : false
     },
     "More About CSE & Privacy..." : {
       "localizations" : {
@@ -12793,6 +12793,76 @@
         }
       }
     },
+    "When you use image search in Safari, CSE will not change the search engine." : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "عندما تستخدم البحث بالصور في سفاري، فلن يغيّر CSE محرك البحث."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wenn Sie die Bildersuche in Safari verwenden, ändert CSE die Suchmaschine nicht."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cuando utiliza la búsqueda de imágenes en Safari, CSE no cambiará el motor de búsqueda."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lorsque vous utilisez la recherche d’images dans Safari, CSE ne changera pas le moteur de recherche."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Safariで画像検索を使用したときは、CSEは検索エンジンを変更しません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Safari에서 이미지 검색을 사용할 때 CSE는 검색 엔진을 변경하지 않습니다."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quando você usar a pesquisa de imagens no Safari, o CSE não alterará o buscador."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Когда вы используете поиск по изображениям в Safari, CSE не изменит поисковую систему."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Коли ви використовуєте пошук зображень у Safari, CSE не змінить пошукову систему."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "当您在 Safari 浏览器中使用图片搜索时，CSE 不会更改搜索引擎。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "當您在 Safari 中使用圖片搜尋時，CSE 不會變更搜尋引擎。"
+          }
+        }
+      }
+    },
     "Without AI" : {
       "localizations" : {
         "ar" : {
@@ -13217,5 +13287,5 @@
       }
     }
   },
-  "version" : "1.1"
+  "version" : "1.3"
 }

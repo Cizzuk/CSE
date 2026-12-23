@@ -63,6 +63,7 @@ extension EditSEView {
                         Button("Done", systemImage: "checkmark") {
                             isOpenSheet = false
                         }
+                        .tint(.dropblue)
                     }
                 }
             }

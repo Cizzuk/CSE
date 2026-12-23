@@ -34,7 +34,7 @@ extension EditSEView {
 
                     Section {
                         Toggle("Disable Percent-encoding", isOn: $cseData.disablePercentEncoding)
-                            .tint(.accent)
+                            .tint(.dropblue)
                     } footer: {
                         Text("Disable percent-encoding of queries. When enabled, some symbols and non-ASCII characters may become unavailable.")
                     }
@@ -86,6 +86,7 @@ extension EditSEView {
                         Button("Done", systemImage: "checkmark") {
                             isOpenSheet = false
                         }
+                        .tint(.dropblue)
                     }
                     #if !os(visionOS)
                         ToolbarItemGroup(placement: .keyboard) {

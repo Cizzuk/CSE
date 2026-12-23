@@ -40,31 +40,31 @@ struct AdvSettingView: View {
 
             Section {
                 Toggle("Disable Checker", isOn: $disablechecker)
-                    .tint(.accent)
+                    .tint(.dropblue)
             } footer: {
                 Text("CSE will not check that you have searched from the search bar.")
             }
 
             Section {
                 Toggle("Ignore Safari Settings", isOn: $ignoreSafariSettings)
-                    .tint(.accent)
+                    .tint(.dropblue)
             } footer: {
                 Text("CSE will ignore Safari Settings and detect the URLs of all Safari search engines.")
             }
 
             Section {
                 Toggle("Ignore Focus Filter", isOn: $ignoreFocusFilter)
-                    .tint(.accent)
+                    .tint(.dropblue)
             }
 
             Section {
                 Toggle("Disable Editing Search Engine Settings from Shortcuts", isOn: $disableEditSEFromShortcuts)
-                    .tint(.accent)
+                    .tint(.dropblue)
             }
 
             Section {
                 Toggle("Disable Getting Search Engine Settings from Shortcuts", isOn: $disableGetSEFromShortcuts)
-                    .tint(.accent)
+                    .tint(.dropblue)
             }
 
             Section {
@@ -85,7 +85,7 @@ struct AdvSettingView: View {
 
             Section {
                 Toggle("Enable Reset Buttons", isOn: $allowReset)
-                    .tint(.accent)
+                    .tint(.dropblue)
                 Button(action: { AppInitializer.resetCSE(target: .defaultCSE) }) {
                     Text("Reset Default Search Engine")
                 }

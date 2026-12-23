@@ -4,7 +4,7 @@
 
     "name": "CSE Content Blocker",
     "description": "__MSG_extension_description__",
-    "version": "5.2",
+    "version": "5.3",
     
     "icons": {
         "512": "images/icon-512.png"

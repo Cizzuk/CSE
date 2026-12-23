@@ -14,7 +14,7 @@ extension View {
         if #available(iOS 26, macOS 26, *) {
             #if os(iOS) && !targetEnvironment(macCatalyst)
                 return AnyView(self)
-                    .tint(.accent)
+                    .tint(.dropblue)
                     .buttonStyle(.glassProminent)
             #else
                 return AnyView(self)
