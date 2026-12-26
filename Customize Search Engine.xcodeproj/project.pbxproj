@@ -526,14 +526,6 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				MARKETING_VERSION = 5.3;
-				OTHER_LDFLAGS = (
-					"-framework",
-					SafariServices,
-					"-framework",
-					WebKit,
-					"-weak_framework",
-					DeclaredAgeRange,
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsg0o0.cse;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -748,14 +740,6 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				MARKETING_VERSION = 5.3;
-				OTHER_LDFLAGS = (
-					"-framework",
-					SafariServices,
-					"-framework",
-					WebKit,
-					"-weak_framework",
-					DeclaredAgeRange,
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsg0o0.cse;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
